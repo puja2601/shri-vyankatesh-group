@@ -34,12 +34,22 @@ const OfficeSection = (props) => {
                   {office.company[currentLang]}
                 </h3>
 
-                <div className="flex items-start gap-2.5 text-sm text-slate-700 mb-4">
-                  <MapPin
-                    size={18}
-                    className="text-amber-600 shrink-0 mt-0.5"
-                  />
-                  <span>{office.address[currentLang]}</span>
+                {/* प्रत्येक पत्त्याच्या ओळीसमोर वेगळा MapPin आयकॉन */}
+                <div className="space-y-3 mb-4">
+                  {office.address[currentLang]
+                    .split("\n")
+                    .map((line, index) => (
+                      <div
+                        key={index}
+                        className="flex items-start gap-2.5 text-sm text-slate-700"
+                      >
+                        <MapPin
+                          size={18}
+                          className="text-amber-600 shrink-0 mt-0.5"
+                        />
+                        <span className="leading-relaxed">{line}</span>
+                      </div>
+                    ))}
                 </div>
               </div>
 

@@ -111,7 +111,7 @@ const DivisionsSection = (props) => {
         <div className="flex flex-wrap items-center justify-center gap-2 mb-10">
           <button
             onClick={() => setSelectedCategory("all")}
-            className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition cursor-pointer ${
+            className={`px-4 py-2 rounded-full text-xl sm:text-xl font-bold transition cursor-pointer ${
               selectedCategory === "all"
                 ? "bg-[#00296b] text-amber-400 shadow-md"
                 : "bg-slate-100 text-slate-700 hover:bg-amber-100"
@@ -124,7 +124,7 @@ const DivisionsSection = (props) => {
             <button
               key={div.uniqueKey}
               onClick={() => setSelectedCategory(div.uniqueKey)}
-              className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition cursor-pointer ${
+              className={`px-4 py-2 rounded-full text-xl sm:text-x font-bold transition cursor-pointer ${
                 selectedCategory === div.uniqueKey
                   ? "bg-[#00296b] text-amber-400 shadow-md"
                   : "bg-slate-100 text-slate-700 hover:bg-amber-100"
@@ -196,6 +196,7 @@ const DivisionsSection = (props) => {
               </div>
 
               <div className="mt-auto pt-4 border-t-3 border-slate-200 flex flex-col gap-2.5">
+                <ReadMoreButton lang={lang} divisionId={item.uniqueKey} />
                 <div className="flex items-center gap-2">
                   <button
                     onClick={() =>
@@ -215,8 +216,6 @@ const DivisionsSection = (props) => {
                     <PhoneCall size={18} />
                   </a>
                 </div>
-
-                <ReadMoreButton lang={lang} divisionId={item.uniqueKey} />
               </div>
             </div>
           ))}

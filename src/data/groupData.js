@@ -238,23 +238,23 @@ export const officesData = [
       en: "Shri Vyankatesh Engineering & Fabrication",
     },
     address: {
-      mr: "कार्यालय: फ्लॅट क्र. ५०२, राम जानकी हाइट्स, विद्यानगर, छत्रपती संभाजीनगर - ४३१००१",
-      en: "Flat No. 502, Ram Janaki Heights, Vidyanagar, Chhatrapati Sambhajinagar - 431001",
+      mr: "कार्यालय: फ्लॅट क्र. ५०२, राम जानकी हाइट्स, विद्यानगर, छत्रपती संभाजीनगर - ४३१००१\nमॅन्युफॅक्चरिंग युनिट: गेट क्र. ५३, लिभेर चौकाच्या बाजूला, डीएम इन्फ्रा जवळ, शेंद्रा एमआयडीसी, छत्रपती संभाजीनगर - ४३११५४",
+      en: "Office: Flat No. 502, Ram Janaki Heights, Vidyanagar, Chhatrapati Sambhajinagar - 431001\nManufacturing Unit: Gate No. 53, Beside Libheor Chowk, Near DM Infra, Shendra MIDC, Chh. Sambhajinagar - 431154",
     },
-    phones: ["8275843778", "7038602999"],
+    phones: ["8530042091", "7038602999"],
     mapQuery: "Vidyanagar+Chhatrapati+Sambhajinagar+431001",
   },
   {
     id: "office-2",
     company: {
-      mr: "श्री व्यंकटेश बिल्डिंग मटेरियल",
-      en: "Shri Vyankatesh Building Material",
+      mr: "श्री व्यंकटेश इंजिनिअरिंग अँड कन्स्ट्रक्शन",
+      en: "Shri Vyankatesh Engineering and Construction",
     },
     address: {
-      mr: "देऊळगाव राजा, जि. बुलढाणा",
-      en: "Deulgaon Raja, Dist. Buldhana",
+      mr: "कार्यालय: फ्लॅट क्र. ५०२, राम जानकी हाइट्स, विद्यानगर, छत्रपती संभाजीनगर - ४३१००१\nमॅन्युफॅक्चरिंग युनिट: गेट क्र. ५३, लिभेर चौकाच्या बाजूला, डीएम इन्फ्रा जवळ, शेंद्रा एमआयडीसी, छत्रपती संभाजीनगर - ४३११५४",
+      en: "Office: Flat No. 502, Ram Janaki Heights, Vidyanagar, Chhatrapati Sambhajinagar - 431001\nManufacturing Unit: Gate No. 53, Beside Libheor Chowk, Near DM Infra, Shendra MIDC, Chh. Sambhajinagar - 431154",
     },
-    phones: ["7038602999", "8087036600"],
-    mapQuery: "Deulgaon+Raja+Buldhana",
+    phones: ["8530042091", "7038602999"],
+    mapQuery: "Vidyanagar+Chhatrapati+Sambhajinagar+431001",
   },
 ];

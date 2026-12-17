@@ -38,7 +38,6 @@ const AboutUs = (props) => {
           desc: "अभियांत्रिकी आणि बांधकाम क्षेत्रातील सखोल तांत्रिक जाण.",
         },
       ],
-      cta: "आमच्याशी संपर्क साधा",
     },
     en: {
       badge: "WHO WE ARE",
@@ -66,7 +65,6 @@ const AboutUs = (props) => {
           desc: "Deep domain expertise across industrial and civil execution.",
         },
       ],
-      cta: "Connect With Us",
     },
   };
 
@@ -114,17 +112,6 @@ const AboutUs = (props) => {
                 </p>
               </div>
             ))}
-          </div>
-
-          {/* संपर्क बटण */}
-          <div className="pt-3">
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 bg-[#00296b] hover:bg-amber-500 text-white hover:text-[#00296b] font-bold text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition"
-            >
-              <span>{data.cta}</span>
-              <ArrowRight size={16} />
-            </a>
           </div>
         </div>
       </div>

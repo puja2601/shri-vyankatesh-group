@@ -136,14 +136,6 @@ const StrengthSection = ({ lang }) => {
               </p>
             </div>
           </div>
-
-          <a
-            href="#contact"
-            className="bg-[#00296b] hover:bg-amber-500 text-white hover:text-[#00296b] font-bold text-xs sm:text-sm px-5 py-3 rounded-xl transition shrink-0 flex items-center gap-2"
-          >
-            <CheckCircle size={16} />
-            <span>{lang ? "Get a Quote" : "कोटेशन मागवा"}</span>
-          </a>
         </div>
       </div>
     </section>
