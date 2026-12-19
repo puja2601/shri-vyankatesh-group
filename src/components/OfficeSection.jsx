@@ -1,5 +1,5 @@
 import React from "react";
-import { MapPin, PhoneCall, ExternalLink } from "lucide-react";
+import { MapPin, PhoneCall, ExternalLink, Mail } from "lucide-react";
 import { officesData } from "../data/groupData";
 import { useOutletContext } from "react-router-dom";
 
@@ -50,6 +50,17 @@ const OfficeSection = (props) => {
                         <span className="leading-relaxed">{line}</span>
                       </div>
                     ))}
+
+                  {/* ईमेल आयडी */}
+                  <div className="flex items-center gap-2.5 text-sm text-slate-700 pt-1">
+                    <Mail size={18} className="text-amber-600 shrink-0" />
+                    <a
+                      href="mailto:sales@shrivenkateshind.com"
+                      className="font-semibold text-[#00296b] hover:text-amber-600 hover:underline transition"
+                    >
+                      sales@shrivenkateshind.com
+                    </a>
+                  </div>
                 </div>
               </div>
 

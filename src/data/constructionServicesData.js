@@ -110,13 +110,13 @@ export const constructionServicesData = [
     descEn:
       "Heavy-duty structural steel mezzanine floors engineered to double your usable warehouse or factory floor area.",
     featuresMr: [
-      "लोड क्षमता: 300 kg/sq.m ते 1500 kg/sq.m पर्यंत हेवी-ड्युटी डिझाइन",
+      "लोड क्षमता: 300 kg/sq.m ते 30000 kg/sq.m पर्यंत हेवी-ड्युटी डिझाइन",
       "फ्लोअरिंग पर्याय: चेकर प्लेट, VDF काँक्रीट डेक किंवा हेवी स्टील ग्रॅटिंग",
       "रचना: नट-बोल्टेड (डिसमेंटल करता येणारे) आणि वेल्डेड स्ट्रक्चर",
       "अतिरिक्त सुविधा: जिना (Staircase), सेफ्टी रेलिंग आणि मटेरियल लोडिंग गेटसह",
     ],
     featuresEn: [
-      "Load Capacity: Heavy-duty 300 kg/sq.m up to 1500 kg/sq.m",
+      "Load Capacity: Heavy-duty 300 kg/sq.m up to 30000 kg/sq.m",
       "Decking Options: Chequered plate, concrete deck, or steel grating",
       "Structure: Modular nut-bolted (relocatable) & welded options",
       "Accessories: Complete with staircases, handrails & pallet gates",

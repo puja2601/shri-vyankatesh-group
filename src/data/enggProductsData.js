@@ -33,6 +33,8 @@ export const enggProductsData = [
       "/images/engg/scissor-Lift10.jpg",
       "/images/engg/scissor-lift11.png",
       "/images/engg/scissor-lift12.png",
+      "/images/engg/scissor-lift13.png",
+      "/images/engg/scissor-lift14.png",
     ],
   },
   {
@@ -46,21 +48,20 @@ export const enggProductsData = [
       "Bridges the height and gap between warehouse loading bays and trucks for rapid, safe forklift and pallet truck movement.",
     featuresMr: [
       "लोडिंग क्षमता: 10,000 kg ते 15,000 kg (मॉडेल: DL)",
-      "प्लॅटफॉर्म साईझ: 2720 mm x 2000 mm",
+      "प्लॅटफॉर्म साईझ: 2720 mm x 2000 mm  (कस्टम उपलब्ध)",
       "लिफ्टिंग / ट्रॅव्हल रेंज: वर (Up) 450 mm आणि खाली (Down) 220 mm",
       "उच्च दर्जाची अँटी-स्किड चेकर प्लेट व पुश-बटण कंट्रोल पॅनेल",
     ],
     featuresEn: [
       "Loading Capacity: 10,000 kg / 15,000 kg (Model: DL)",
-      "Platform Size: 2720 mm x 2000 mm",
+      "Platform Size: 2720 mm x 2000 mm (Custom available)",
       "Lifting / Travel Range: Up Travel 450 mm & Down Travel 220 mm",
       "High-tensile anti-skid chequered platform with push-button control panel",
     ],
     images: [
       "/images/engg/dock-leveler1.png",
       "/images/engg/dock-leveler2.jpg",
-      "/images/engg/dock-leveler3.jpg",
-      "/images/engg/dock-leveler4.png",
+      "/images/engg/dock-leveler3.png",
     ],
   },
   {
@@ -73,14 +74,14 @@ export const enggProductsData = [
     descEn:
       "Mobile and fixed yard ramps enabling forklifts to drive directly from ground level into containers and trucks.",
     featuresMr: [
-      "लोडिंग क्षमता: 10,000 kg ते 15,000 kg (मॉडेल: HDR)",
-      "प्लॅटफॉर्म साईझ: 3000 mm x 2100 mm (एकूण लांबी: 12,000 mm / 12 मीटर)",
+      "लोडिंग क्षमता: 10,000 kg ते 25,000 kg (मॉडेल: HDR/Manual)",
+      "प्लॅटफॉर्म साईझ: 3000 mm x 2100 mm (एकूण लांबी: 12,000 mm / 12 मीटर) (कस्टम उपलब्ध)",
       "लिफ्टिंग उंची (Up-Down Travel): 1200 mm ते 1700 mm (1.2 मी. ते 1.7 मी.) ॲडजस्टेबल",
       "हाय-ग्रिप स्टील ग्रेटिंग पृष्ठभाग व सहज हलवण्यासाठी हेवी-ड्युटी चाके",
     ],
     featuresEn: [
-      "Loading Capacity: 10,000 kg / 15,000 kg (Model: HDR)",
-      "Platform Size: 3000 mm x 2100 mm (Total Length: 12,000 mm / 12 m)",
+      "Loading Capacity: 10,000 kg / 25,000 kg (Model: HDR/Manual)",
+      "Platform Size: 3000 mm x 2100 mm (Total Length: 12,000 mm / 12 m) (Custom available)",
       "Lifting Height (Up-Down Travel): Adjustable from 1200 mm to 1700 mm",
       "High-grip serrated steel grating surface with heavy-duty mobility wheels",
     ],
@@ -181,6 +182,7 @@ export const enggProductsData = [
       "/images/engg/drum-lifter2.png",
       "/images/engg/drum-lifter3.jpg",
       "/images/engg/drum-lifter4.jpg",
+      "/images/engg/drum-lifter5.png",
     ],
   },
   {
@@ -211,7 +213,6 @@ export const enggProductsData = [
       "/images/engg/Pallet-Truck-4.jpg",
       "/images/engg/Pallet-Truck-5.jpg",
       "/images/engg/Pallet-Truck-6.jpg",
-      "/images/engg/Pallet-Truck-7.jpg",
     ],
   },
   {
@@ -224,28 +225,164 @@ export const enggProductsData = [
     descEn:
       "Manual, semi-electric, and fully electric stackers engineered for high-density warehouse racking and stacking.",
     featuresMr: [
-      "क्षमता (Rated Load): 1000 kg (1 Ton)",
+      "क्षमता (Rated Load): 2000 kg (2 Ton)",
       "लिफ्टिंग उंची (Lifting Height): 1600 mm ते 3000 mm (1.6 मी. ते 3 मीटर)",
       "फोर्क लांबी (Fork Length): 900 mm / 1150 mm (रुंदी पर्याय: 540 mm)",
-      "मशीनचे स्वतःचे वजन (Self Weight): 150 kg ते 250 kg",
+      "मशीनचे स्वतःचे वजन (Self Weight): 150 kg ते 700 kg",
       "कमी जागेत वळणारा कॉम्पॅक्ट डिझाइन (मॅन्युअल व बॅटरी ऑपरेटेड पर्याय)",
     ],
     featuresEn: [
-      "Rated Load Capacity: 1000 kg (1 Ton)",
+      "Rated Load Capacity: 2000 kg (2 Ton)",
       "Lifting Height: 1600 mm to 3000 mm (1.6m to 3m)",
       "Fork Length: 900 mm / 1150 mm (Fork Width option: 540 mm)",
-      "Self Weight: 150 kg to 250 kg",
+      "Self Weight: 150 kg to 700 kg",
       "Compact turning radius for narrow aisles (Manual & Battery-operated models)",
     ],
     images: [
-      "/images/engg/stacker-1.png",
       "/images/engg/stacker-2.png",
       "/images/engg/stacker-3.png",
       "/images/engg/stacker-4.png",
       "/images/engg/stacker-5.png",
       "/images/engg/stacker-6.png",
-      "/images/engg/stacker-7.png",
-      "/images/engg/stacker-8.png",
+      "/images/engg/s-stacker1.jpg",
     ],
+  },
+  {
+    id: "09",
+    slug: "vrc",
+    nameMr: "व्हर्टिकल रेसिप्रोकेटिंग कन्व्हेयर (VRC)",
+    nameEn: "Vertical Reciprocating Conveyor (VRC)",
+    descMr:
+      "जड माल किंवा पॅलेट्स एका मजल्यावरून दुसऱ्या मजल्यावर सुरक्षितपणे आणि वेगाने ने-आण करण्यासाठी मजबूत हायड्रॉलिक किंवा मेकॅनिकल लिफ्टिंग सिस्टीम.",
+    descEn:
+      "Heavy-duty hydraulic or mechanical lifting system designed to safely and efficiently transfer heavy materials and pallets between multiple floors in factories and warehouses.",
+    featuresMr: [
+      "क्षमता (Capacity): 500 kg ते 5 Ton पर्यंत (कस्टम उपलब्ध)",
+      "लिफ्टिंग उंची: 3 मीटर ते 15 मीटरपर्यंत (G+1 ते G+4 मजले)",
+      "हायड्रॉलिक आणि मेकॅनिकल दोन्ही प्रकारांमध्ये उपलब्ध",
+      "सेफ्टी इंटरलॉक डोअर्स आणि ओव्हरलोड प्रोटेक्शन",
+      "कमी जागेत बसणारी कस्टमाइज्ड प्लॅटफॉर्म डिझाइन",
+    ],
+    featuresEn: [
+      "Capacity: Available from 500 kg to 5 Ton (Custom available)",
+      "Lifting Height: 3 meters up to 15 meters (G+1 to G+4 floors)",
+      "Available in both hydraulic and mechanical configurations",
+      "Safety interlock doors and overload protection",
+      "Space-saving customized platform design",
+    ],
+    images: [
+      "/images/engg/vrc1.jpg",
+      "/images/engg/vrc2.jpg",
+      "/images/engg/vrc3.jpg",
+      "/images/engg/vrc4.jpg",
+    ],
+  },
+  {
+    id: "10",
+    slug: "stainless-steel-stacker",
+    nameMr: "स्टेनलेस स्टील स्टॅकर",
+    nameEn: "Stainless Steel Stacker",
+    descMr:
+      "फार्मा, फूड, डेअरी आणि केमिकल उद्योगांसाठी गंज-प्रतिरोधक (Rust-proof) आणि स्वच्छतेचे नियम पाळणारे मजबूत स्टेनलेस स्टील स्टॅकर्स.",
+    descEn:
+      "Corrosion-resistant stainless steel stackers engineered specifically for hygienic environments in pharmaceutical, food, dairy, and chemical industries.",
+    featuresMr: [
+      "मटेरियल: उच्च दर्जाचे SS 304 / SS 316 ग्रेड स्टेनलेस स्टील",
+      "क्षमता (Capacity): 500 kg ते 2 Ton पर्यंत उपलब्ध",
+      "लिफ्टिंग उंची: 1600 mm ते 3000 mm (कस्टम उपलब्ध)",
+      "क्लीनरूम (Cleanroom) आणि ओल्या वातावरणात वापरण्यासाठी योग्य",
+    ],
+    featuresEn: [
+      "Material: High-grade SS 304 / SS 316 stainless steel",
+      "Capacity: Available from 500 kg to 2 Ton",
+      "Lifting Height: 1600 mm to 3000 mm (Custom available)",
+      "Ideal for cleanrooms, wash-down, and corrosive environments",
+    ],
+    images: [
+      "/images/engg/ss-stacker1.jpg",
+      "/images/engg/ss-stacker2.jpg",
+      "/images/engg/ss-stacker3.jpg",
+    ],
+  },
+  {
+    id: "11",
+    slug: "cranes",
+    nameMr: "इंडस्ट्रियल क्रेन्स",
+    nameEn: "Industrial Cranes",
+    descMr:
+      "कारखाने, वर्कशॉप आणि मोठ्या मॅन्युफॅक्चरिंग युनिट्समध्ये अवजड मशिनरी व मटेरियल सुरक्षितपणे उचलण्यासाठी EOT, जिब (Jib) आणि गँट्री क्रेन्स.",
+    descEn:
+      "Heavy-duty EOT, Jib, and Gantry cranes engineered for safe, precise lifting and movement of heavy industrial loads inside factories and workshops.",
+    featuresMr: [
+      "प्रकार: सिंगल/डबल गर्डर EOT क्रेन, जिब क्रेन आणि गँट्री क्रेन",
+      "क्षमता (Capacity): 1 Ton ते 25 Ton पर्यंत उपलब्ध (कस्टम डिझाइन)",
+      "पेंडंट आणि वायरलेस रिमोट कंट्रोलचा पर्याय",
+      "हेवी-ड्युटी होइस्ट, लिमिट स्विच आणि सेफ्टी ब्रेक सिस्टीम",
+    ],
+    featuresEn: [
+      "Types: Single/Double Girder EOT, Jib, and Gantry Cranes",
+      "Capacity: Available from 1 Ton to 25 Ton (Custom-built)",
+      "Pendant and wireless radio remote control options",
+      "Heavy-duty hoist, limit switches, and fail-safe braking system",
+    ],
+    images: [
+      "/images/engg/crane1.png",
+      "/images/engg/crane2.png",
+      "/images/engg/crane3.png",
+      "/images/engg/crane4.png",
+      "/images/engg/crane5.png",
+      "/images/engg/crane6.png",
+      "/images/engg/crane7.png",
+    ],
+  },
+  {
+    id: "12",
+    slug: "aerial-work-platform",
+    nameMr: "एरियल वर्क प्लॅटफॉर्म",
+    nameEn: "Aerial Work Platform",
+    descMr:
+      "उंचावरील मेंटेनन्स, इलेक्ट्रिकल काम, पेंटिंग आणि वेअरहाऊस इन्स्टॉलेशन सुरक्षितपणे करण्यासाठी मोबाईल आणि हायड्रॉलिक एरियल वर्क प्लॅटफॉर्म.",
+    descEn:
+      "Mobile hydraulic aerial work platforms designed to safely elevate technicians and tools for high-reach maintenance, electrical, and installation tasks.",
+    featuresMr: [
+      "वर्किंग उंची (Working Height): 6 मीटर ते 16 मीटरपर्यंत",
+      "क्षमता: 200 kg ते 500 kg पर्यंत",
+      "सेफ्टी रेलिंग, इमर्जन्सी स्टॉप आणि मॅन्युअल लोअरिंग व्हॉल्व्ह",
+      "AC/DC बॅटरी ऑपरेटेड आणि पुश-अराउंड मॉडेल्स उपलब्ध",
+    ],
+    featuresEn: [
+      "Working Height: 6 meters up to 16 meters",
+      "Platform Capacity: 200 kg to 500 kg",
+      "Guardrails, emergency stop, and manual lowering valve",
+      "Available in AC/DC battery-operated and push-around variants",
+    ],
+    images: [
+      "/images/engg/awp1.png",
+      "/images/engg/awp2.png",
+      "/images/engg/awp3.png",
+    ],
+  },
+  {
+    id: "13",
+    slug: "battery-operated-platform-truck",
+    nameMr: "बॅटरी ऑपरेटेड प्लॅटफॉर्म ट्रक",
+    nameEn: "Battery Operated Platform Truck",
+    descMr:
+      "मोठ्या कारखान्यांमध्ये, विमानतळावर, हॉस्पिटल किंवा वेअरहाऊसमध्ये प्रदूषणमुक्त आणि शांतपणे जड माल ने-आण करण्यासाठी बॅटरीवर चालणारे प्लॅटफॉर्म ट्रक.",
+    descEn:
+      "Eco-friendly, low-noise battery-operated platform trucks designed for effortless horizontal transport of heavy loads across factories and warehouses.",
+    featuresMr: [
+      "क्षमता (Load Capacity): 1 Ton ते 5 Ton पर्यंत उपलब्ध",
+      "लाँग-लाइफ इंडस्ट्रियल बॅटरी आणि इन-बिल्ट चार्जर",
+      "अँटी-स्किड फ्लॅटबेड प्लॅटफॉर्म (साईड रेलिंग पर्यायासह)",
+      "कमी मेंटेनन्स आणि सहज ड्रायव्हिंग कंट्रोल",
+    ],
+    featuresEn: [
+      "Load Capacity: Available from 1 Ton to 5 Ton",
+      "Long-life industrial battery with smart charger",
+      "Anti-skid flatbed platform (optional side railings)",
+      "Low maintenance with smooth ergonomic drive controls",
+    ],
+    images: ["/images/engg/bopt1.png", "/images/engg/bopt2.png"],
   },
 ];
